@@ -1,4 +1,4 @@
-Getting a list of available types:
+a1.  Getting list of available types:
 ```
 {
   __schema {
@@ -7,4 +7,17 @@ Getting a list of available types:
     }
   }
 }
+```
+
+a2.  Getting a list of available queries:
+```
+{
+  __type(name: "Query") {
+    name
+    fields {
+      name
+    }
+  }
+}
+
 ```
