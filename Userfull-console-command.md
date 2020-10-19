@@ -1,5 +1,5 @@
-# Elastic search:
+## Elastic search:
 **Runnin as a deamon:** `./bin/elasticsearch -d -p pid`
 
-# RVM:
+## RVM:
 **Make rvm command available** `source /usr/local/rvm/scripts/rvm`
